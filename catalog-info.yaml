@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: terraform-google-project-factory
+  description: "Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs"
+  annotations:
+    github.com/project-slug: blavity/terraform-google-project-factory
+spec:
+  type: infra
+  lifecycle: production
+  owner: engineering
